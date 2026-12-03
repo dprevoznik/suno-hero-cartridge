@@ -1,0 +1,37 @@
+{
+  "title": "Song Library",
+  "tracks": [
+    {
+      "title": "what\u2019s the reason(ing)?",
+      "display_title": "REASON(ING)?",
+      "notes": 59,
+      "seconds": 30.0,
+      "audio_bank": 3,
+      "menu_bank": 11
+    },
+    {
+      "title": "Context Window Shopping",
+      "display_title": "CTX WINDOW SHOP",
+      "notes": 58,
+      "seconds": 30.0,
+      "audio_bank": 12,
+      "menu_bank": 20
+    },
+    {
+      "title": "Branch Manager",
+      "display_title": "BRANCH MANAGER",
+      "notes": 72,
+      "seconds": 30.0,
+      "audio_bank": 21,
+      "menu_bank": 29
+    },
+    {
+      "title": "Turn the Suno Up",
+      "display_title": "TURN THE SUNO UP",
+      "notes": 68,
+      "seconds": 30.0,
+      "audio_bank": 30,
+      "menu_bank": 38
+    }
+  ]
+}

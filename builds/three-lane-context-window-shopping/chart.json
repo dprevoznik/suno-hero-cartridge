@@ -1,0 +1,270 @@
+{
+  "title": "Context Window Shopping",
+  "source": "context-window-shopping.mp3",
+  "source_sha256": "435bdd646df289de9f70f97c06487727007c4a3828c3ba8864f079a30a58351e",
+  "source_start_seconds": 4.55,
+  "sample_rate": 8192,
+  "sample_count": 245760,
+  "seconds": 30,
+  "fps": 59.72750056960583,
+  "lanes": 3,
+  "layout": "dpad-b-a",
+  "chart_method": "supplied beat times",
+  "notes": [
+    {
+      "frame": 27,
+      "lane": 1
+    },
+    {
+      "frame": 58,
+      "lane": 0,
+      "direction": "up"
+    },
+    {
+      "frame": 89,
+      "lane": 2
+    },
+    {
+      "frame": 119,
+      "lane": 0,
+      "direction": "down"
+    },
+    {
+      "frame": 150,
+      "lane": 1
+    },
+    {
+      "frame": 181,
+      "lane": 2
+    },
+    {
+      "frame": 212,
+      "lane": 0,
+      "direction": "left"
+    },
+    {
+      "frame": 242,
+      "lane": 2
+    },
+    {
+      "frame": 273,
+      "lane": 1
+    },
+    {
+      "frame": 304,
+      "lane": 0,
+      "direction": "right"
+    },
+    {
+      "frame": 335,
+      "lane": 2
+    },
+    {
+      "frame": 365,
+      "lane": 0,
+      "direction": "up"
+    },
+    {
+      "frame": 396,
+      "lane": 2
+    },
+    {
+      "frame": 427,
+      "lane": 2
+    },
+    {
+      "frame": 458,
+      "lane": 0,
+      "direction": "down"
+    },
+    {
+      "frame": 488,
+      "lane": 2
+    },
+    {
+      "frame": 519,
+      "lane": 1
+    },
+    {
+      "frame": 550,
+      "lane": 0,
+      "direction": "left"
+    },
+    {
+      "frame": 580,
+      "lane": 2
+    },
+    {
+      "frame": 611,
+      "lane": 0,
+      "direction": "right"
+    },
+    {
+      "frame": 642,
+      "lane": 1
+    },
+    {
+      "frame": 673,
+      "lane": 2
+    },
+    {
+      "frame": 703,
+      "lane": 0,
+      "direction": "up"
+    },
+    {
+      "frame": 734,
+      "lane": 2
+    },
+    {
+      "frame": 765,
+      "lane": 1
+    },
+    {
+      "frame": 796,
+      "lane": 0,
+      "direction": "down"
+    },
+    {
+      "frame": 827,
+      "lane": 2
+    },
+    {
+      "frame": 857,
+      "lane": 0,
+      "direction": "left"
+    },
+    {
+      "frame": 888,
+      "lane": 2
+    },
+    {
+      "frame": 919,
+      "lane": 2
+    },
+    {
+      "frame": 950,
+      "lane": 0,
+      "direction": "right"
+    },
+    {
+      "frame": 980,
+      "lane": 2
+    },
+    {
+      "frame": 1011,
+      "lane": 1
+    },
+    {
+      "frame": 1042,
+      "lane": 0,
+      "direction": "up"
+    },
+    {
+      "frame": 1073,
+      "lane": 2
+    },
+    {
+      "frame": 1104,
+      "lane": 0,
+      "direction": "down"
+    },
+    {
+      "frame": 1134,
+      "lane": 1
+    },
+    {
+      "frame": 1165,
+      "lane": 2
+    },
+    {
+      "frame": 1196,
+      "lane": 0,
+      "direction": "left"
+    },
+    {
+      "frame": 1227,
+      "lane": 2
+    },
+    {
+      "frame": 1257,
+      "lane": 1
+    },
+    {
+      "frame": 1288,
+      "lane": 0,
+      "direction": "right"
+    },
+    {
+      "frame": 1319,
+      "lane": 2
+    },
+    {
+      "frame": 1350,
+      "lane": 0,
+      "direction": "up"
+    },
+    {
+      "frame": 1380,
+      "lane": 2
+    },
+    {
+      "frame": 1411,
+      "lane": 2
+    },
+    {
+      "frame": 1442,
+      "lane": 0,
+      "direction": "down"
+    },
+    {
+      "frame": 1473,
+      "lane": 2
+    },
+    {
+      "frame": 1503,
+      "lane": 1
+    },
+    {
+      "frame": 1534,
+      "lane": 0,
+      "direction": "left"
+    },
+    {
+      "frame": 1565,
+      "lane": 2
+    },
+    {
+      "frame": 1596,
+      "lane": 0,
+      "direction": "right"
+    },
+    {
+      "frame": 1627,
+      "lane": 1
+    },
+    {
+      "frame": 1657,
+      "lane": 2
+    },
+    {
+      "frame": 1688,
+      "lane": 0,
+      "direction": "up"
+    },
+    {
+      "frame": 1719,
+      "lane": 2
+    },
+    {
+      "frame": 1750,
+      "lane": 1
+    },
+    {
+      "frame": 1781,
+      "lane": 0,
+      "direction": "down"
+    }
+  ],
+  "display_title": "CTX WINDOW SHOP"
+}

@@ -1,0 +1,40 @@
+body {
+  background: radial-gradient(ellipse at 45% 47%, #34202b 0, #171315 60%, #111012 85%);
+  color: #fff1df;
+}
+
+header {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin: 0 auto;
+  padding: 18px 12px;
+  width: min(640px, calc(100% - 36px));
+}
+
+h1, p { margin: 0; }
+h1 { font-family: Georgia, serif; font-size: 24px; }
+p { color: #dbc6c5; font-size: 13px; }
+
+kbd {
+  background: #332229;
+  border: 1px solid #6f4953;
+  border-radius: 6px;
+  color: #fff1df;
+  padding: 3px 5px;
+  white-space: nowrap;
+}
+
+#game {
+  align-items: center;
+  height: calc(100% - 112px);
+  justify-content: center;
+}
+
+#game canvas {
+  border: 1px solid #754453;
+  height: auto;
+  width: min(640px, calc(100vw - 24px), calc((100dvh - 112px) * 10 / 9));
+}

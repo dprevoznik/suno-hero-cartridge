@@ -1,0 +1,274 @@
+{
+  "title": "what’s the reason(ing)?",
+  "source": "whats-the-reasoning.mp3",
+  "source_sha256": "e5e8596b341c0f61c7a5d9197381315f29da091138e41869557a592fe325e2fb",
+  "source_start_seconds": 3.94,
+  "sample_rate": 8192,
+  "sample_count": 245760,
+  "seconds": 30,
+  "fps": 59.72750056960583,
+  "lanes": 3,
+  "chart_method": "supplied beat times",
+  "notes": [
+    {
+      "frame": 31,
+      "lane": 1
+    },
+    {
+      "frame": 61,
+      "lane": 0,
+      "direction": "up"
+    },
+    {
+      "frame": 91,
+      "lane": 2
+    },
+    {
+      "frame": 121,
+      "lane": 0,
+      "direction": "down"
+    },
+    {
+      "frame": 151,
+      "lane": 1
+    },
+    {
+      "frame": 181,
+      "lane": 2
+    },
+    {
+      "frame": 210,
+      "lane": 0,
+      "direction": "left"
+    },
+    {
+      "frame": 240,
+      "lane": 2
+    },
+    {
+      "frame": 270,
+      "lane": 1
+    },
+    {
+      "frame": 300,
+      "lane": 0,
+      "direction": "right"
+    },
+    {
+      "frame": 330,
+      "lane": 2
+    },
+    {
+      "frame": 359,
+      "lane": 0,
+      "direction": "up"
+    },
+    {
+      "frame": 389,
+      "lane": 2
+    },
+    {
+      "frame": 419,
+      "lane": 2
+    },
+    {
+      "frame": 449,
+      "lane": 0,
+      "direction": "down"
+    },
+    {
+      "frame": 479,
+      "lane": 2
+    },
+    {
+      "frame": 508,
+      "lane": 1
+    },
+    {
+      "frame": 538,
+      "lane": 0,
+      "direction": "left"
+    },
+    {
+      "frame": 568,
+      "lane": 2
+    },
+    {
+      "frame": 598,
+      "lane": 0,
+      "direction": "right"
+    },
+    {
+      "frame": 627,
+      "lane": 1
+    },
+    {
+      "frame": 657,
+      "lane": 2
+    },
+    {
+      "frame": 687,
+      "lane": 0,
+      "direction": "up"
+    },
+    {
+      "frame": 717,
+      "lane": 2
+    },
+    {
+      "frame": 746,
+      "lane": 1
+    },
+    {
+      "frame": 776,
+      "lane": 0,
+      "direction": "down"
+    },
+    {
+      "frame": 806,
+      "lane": 2
+    },
+    {
+      "frame": 836,
+      "lane": 0,
+      "direction": "left"
+    },
+    {
+      "frame": 865,
+      "lane": 2
+    },
+    {
+      "frame": 895,
+      "lane": 2
+    },
+    {
+      "frame": 925,
+      "lane": 0,
+      "direction": "right"
+    },
+    {
+      "frame": 955,
+      "lane": 2
+    },
+    {
+      "frame": 984,
+      "lane": 1
+    },
+    {
+      "frame": 1014,
+      "lane": 0,
+      "direction": "up"
+    },
+    {
+      "frame": 1044,
+      "lane": 2
+    },
+    {
+      "frame": 1074,
+      "lane": 0,
+      "direction": "down"
+    },
+    {
+      "frame": 1103,
+      "lane": 1
+    },
+    {
+      "frame": 1133,
+      "lane": 2
+    },
+    {
+      "frame": 1163,
+      "lane": 0,
+      "direction": "left"
+    },
+    {
+      "frame": 1193,
+      "lane": 2
+    },
+    {
+      "frame": 1222,
+      "lane": 1
+    },
+    {
+      "frame": 1252,
+      "lane": 0,
+      "direction": "right"
+    },
+    {
+      "frame": 1282,
+      "lane": 2
+    },
+    {
+      "frame": 1312,
+      "lane": 0,
+      "direction": "up"
+    },
+    {
+      "frame": 1341,
+      "lane": 2
+    },
+    {
+      "frame": 1371,
+      "lane": 2
+    },
+    {
+      "frame": 1401,
+      "lane": 0,
+      "direction": "down"
+    },
+    {
+      "frame": 1431,
+      "lane": 2
+    },
+    {
+      "frame": 1461,
+      "lane": 1
+    },
+    {
+      "frame": 1490,
+      "lane": 0,
+      "direction": "left"
+    },
+    {
+      "frame": 1520,
+      "lane": 2
+    },
+    {
+      "frame": 1550,
+      "lane": 0,
+      "direction": "right"
+    },
+    {
+      "frame": 1580,
+      "lane": 1
+    },
+    {
+      "frame": 1609,
+      "lane": 2
+    },
+    {
+      "frame": 1639,
+      "lane": 0,
+      "direction": "up"
+    },
+    {
+      "frame": 1669,
+      "lane": 2
+    },
+    {
+      "frame": 1698,
+      "lane": 1
+    },
+    {
+      "frame": 1728,
+      "lane": 0,
+      "direction": "down"
+    },
+    {
+      "frame": 1758,
+      "lane": 2
+    }
+  ],
+  "display_title": "REASON(ING)?",
+  "layout": "dpad-b-a"
+}

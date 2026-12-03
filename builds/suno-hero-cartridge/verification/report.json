@@ -1,0 +1,34 @@
+{
+  "sha256": "c9bc0735cf1ec623004273d4530d41dc2bd571cfa43663131bfa7e92bd06c8a5",
+  "title_audio_loop": "Turn the Suno Up",
+  "title_meter_states_observed": 23,
+  "title_has_no_song_caption": true,
+  "carousel": "Side arrows only. Left and right wrap. B returns to title.",
+  "playthroughs": [
+    {
+      "track": "what\u2019s the reason(ing)?",
+      "perfect": 59,
+      "good": 0,
+      "miss": 0
+    },
+    {
+      "track": "Context Window Shopping",
+      "perfect": 58,
+      "good": 0,
+      "miss": 0
+    },
+    {
+      "track": "Branch Manager",
+      "perfect": 72,
+      "good": 0,
+      "miss": 0
+    },
+    {
+      "track": "Turn the Suno Up",
+      "perfect": 68,
+      "good": 0,
+      "miss": 0
+    }
+  ],
+  "pause": "Resume selected by default. Up and Down wrap. A confirms all three options. Holding Start does not skip the menu. Resuming preserves chart timing."
+}

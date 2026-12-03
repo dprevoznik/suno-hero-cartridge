@@ -1,0 +1,313 @@
+{
+  "title": "Turn the Suno Up",
+  "source": "turn-the-suno-up.mp3",
+  "source_sha256": "e32f26c6dc8678afbbf78685a20d82811d232922a9d1125c50f9bf0dc2a280ce",
+  "source_start_seconds": 0,
+  "sample_rate": 8192,
+  "sample_count": 245760,
+  "seconds": 30,
+  "fps": 59.72750056960583,
+  "lanes": 3,
+  "chart_method": "supplied beat times",
+  "notes": [
+    {
+      "frame": 29,
+      "lane": 1
+    },
+    {
+      "frame": 55,
+      "lane": 0,
+      "direction": "up"
+    },
+    {
+      "frame": 81,
+      "lane": 2
+    },
+    {
+      "frame": 107,
+      "lane": 0,
+      "direction": "down"
+    },
+    {
+      "frame": 133,
+      "lane": 1
+    },
+    {
+      "frame": 159,
+      "lane": 2
+    },
+    {
+      "frame": 185,
+      "lane": 0,
+      "direction": "left"
+    },
+    {
+      "frame": 210,
+      "lane": 2
+    },
+    {
+      "frame": 236,
+      "lane": 1
+    },
+    {
+      "frame": 262,
+      "lane": 0,
+      "direction": "right"
+    },
+    {
+      "frame": 288,
+      "lane": 2
+    },
+    {
+      "frame": 314,
+      "lane": 0,
+      "direction": "up"
+    },
+    {
+      "frame": 340,
+      "lane": 2
+    },
+    {
+      "frame": 366,
+      "lane": 2
+    },
+    {
+      "frame": 391,
+      "lane": 0,
+      "direction": "down"
+    },
+    {
+      "frame": 417,
+      "lane": 2
+    },
+    {
+      "frame": 443,
+      "lane": 1
+    },
+    {
+      "frame": 469,
+      "lane": 0,
+      "direction": "left"
+    },
+    {
+      "frame": 495,
+      "lane": 2
+    },
+    {
+      "frame": 521,
+      "lane": 0,
+      "direction": "right"
+    },
+    {
+      "frame": 547,
+      "lane": 1
+    },
+    {
+      "frame": 573,
+      "lane": 2
+    },
+    {
+      "frame": 598,
+      "lane": 0,
+      "direction": "up"
+    },
+    {
+      "frame": 624,
+      "lane": 2
+    },
+    {
+      "frame": 650,
+      "lane": 1
+    },
+    {
+      "frame": 676,
+      "lane": 0,
+      "direction": "down"
+    },
+    {
+      "frame": 702,
+      "lane": 2
+    },
+    {
+      "frame": 728,
+      "lane": 0,
+      "direction": "left"
+    },
+    {
+      "frame": 754,
+      "lane": 2
+    },
+    {
+      "frame": 780,
+      "lane": 2
+    },
+    {
+      "frame": 805,
+      "lane": 0,
+      "direction": "right"
+    },
+    {
+      "frame": 831,
+      "lane": 2
+    },
+    {
+      "frame": 857,
+      "lane": 1
+    },
+    {
+      "frame": 883,
+      "lane": 0,
+      "direction": "up"
+    },
+    {
+      "frame": 909,
+      "lane": 2
+    },
+    {
+      "frame": 935,
+      "lane": 0,
+      "direction": "down"
+    },
+    {
+      "frame": 960,
+      "lane": 1
+    },
+    {
+      "frame": 986,
+      "lane": 2
+    },
+    {
+      "frame": 1012,
+      "lane": 0,
+      "direction": "left"
+    },
+    {
+      "frame": 1038,
+      "lane": 2
+    },
+    {
+      "frame": 1064,
+      "lane": 1
+    },
+    {
+      "frame": 1090,
+      "lane": 0,
+      "direction": "right"
+    },
+    {
+      "frame": 1115,
+      "lane": 2
+    },
+    {
+      "frame": 1141,
+      "lane": 0,
+      "direction": "up"
+    },
+    {
+      "frame": 1167,
+      "lane": 2
+    },
+    {
+      "frame": 1193,
+      "lane": 2
+    },
+    {
+      "frame": 1219,
+      "lane": 0,
+      "direction": "down"
+    },
+    {
+      "frame": 1245,
+      "lane": 2
+    },
+    {
+      "frame": 1270,
+      "lane": 1
+    },
+    {
+      "frame": 1296,
+      "lane": 0,
+      "direction": "left"
+    },
+    {
+      "frame": 1322,
+      "lane": 2
+    },
+    {
+      "frame": 1348,
+      "lane": 0,
+      "direction": "right"
+    },
+    {
+      "frame": 1373,
+      "lane": 1
+    },
+    {
+      "frame": 1399,
+      "lane": 2
+    },
+    {
+      "frame": 1425,
+      "lane": 0,
+      "direction": "up"
+    },
+    {
+      "frame": 1451,
+      "lane": 2
+    },
+    {
+      "frame": 1477,
+      "lane": 1
+    },
+    {
+      "frame": 1502,
+      "lane": 0,
+      "direction": "down"
+    },
+    {
+      "frame": 1528,
+      "lane": 2
+    },
+    {
+      "frame": 1554,
+      "lane": 0,
+      "direction": "left"
+    },
+    {
+      "frame": 1580,
+      "lane": 2
+    },
+    {
+      "frame": 1606,
+      "lane": 2
+    },
+    {
+      "frame": 1632,
+      "lane": 0,
+      "direction": "right"
+    },
+    {
+      "frame": 1657,
+      "lane": 2
+    },
+    {
+      "frame": 1683,
+      "lane": 1
+    },
+    {
+      "frame": 1709,
+      "lane": 0,
+      "direction": "up"
+    },
+    {
+      "frame": 1735,
+      "lane": 2
+    },
+    {
+      "frame": 1761,
+      "lane": 0,
+      "direction": "down"
+    }
+  ],
+  "layout": "dpad-b-a"
+}
